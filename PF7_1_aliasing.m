@@ -1,11 +1,4 @@
-%% Enunciado
 % Vamos a comprobar el efecto del aliasing al muestrear una señal analógica
-% Como sabes, este problema se produce cuando se muestrea a una frecuencia 
-% inferior al doble de la frecuencia máxima contenida en la señal.
-% No vamos a utilizar una señal de sonido real porque no podemos evitar el 
-% filtro antialiasing existente en la tarjeta de sonido del PC. 
-% Lo que haremos será definir una señal analógica sencilla:
-% Por ejemplo, si la muestreamos a 16384 Hz durante 0.5 segundos
 
 fs = 16384;
 t = 0:1/fs:0.5; N = length(t);
@@ -22,9 +15,6 @@ figure, plot(f,abs(X16));
 soundsc(x16, fs);
 
 %% Ejercicio
-% Repite lo anterior, pero muestreando a 8192 Hz (se producirá aliasing). 
-% Escúchala y compara el espectro en este caso con el de la señal anterior 
-% sin aliasing. Muestra las gráficas de ambos espectros y compáralaos.
 
 fs2 = 8192;
 t2 = 0:1/fs2:0.5; N2 = length(t2);
